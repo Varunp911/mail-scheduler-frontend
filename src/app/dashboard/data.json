@@ -1,0 +1,222 @@
+{
+    "meals": [
+        {
+            "id": "1",
+            "name": "Moong Dal Cheela with Paneer",
+            "category": "breakfast",
+            "calories": 320,
+            "protein": 22,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1630383249116-29a320577da7?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "2",
+            "name": "Masala Egg Bhurji",
+            "category": "breakfast",
+            "calories": 380,
+            "protein": 25,
+            "isVeg": false,
+            "image": "https://images.unsplash.com/photo-1588145450860-29c87d468249?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "3",
+            "name": "Paneer Bhurji with Roti",
+            "category": "breakfast",
+            "calories": 420,
+            "protein": 20,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "4",
+            "name": "Soya Chunk Pulao",
+            "category": "lunch",
+            "calories": 450,
+            "protein": 30,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "5",
+            "name": "Grilled Chicken & Quinoa",
+            "category": "lunch",
+            "calories": 520,
+            "protein": 42,
+            "isVeg": false,
+            "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "6",
+            "name": "Chana Masala Bowl",
+            "category": "lunch",
+            "calories": 380,
+            "protein": 18,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1542367592-8849eb950fd8?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "7",
+            "name": "Chicken Tikka (Grilled)",
+            "category": "dinner",
+            "calories": 420,
+            "protein": 38,
+            "isVeg": false,
+            "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "8",
+            "name": "Palak Paneer (Clean)",
+            "category": "dinner",
+            "calories": 350,
+            "protein": 22,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1601050630597-3f1ebe139266?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "9",
+            "name": "Fish Curry (Steamed)",
+            "category": "dinner",
+            "calories": 380,
+            "protein": 32,
+            "isVeg": false,
+            "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+            "id": "10",
+            "name": "Tofu & Veggie Stir Fry",
+            "category": "dinner",
+            "calories": 320,
+            "protein": 24,
+            "isVeg": true,
+            "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80"
+        }
+    ],
+    "mealPlan": {
+        "2025-12-15": {
+            "breakfast": {
+                "name": "Poha",
+                "calories": 250
+            },
+            "lunch": {
+                "name": "Rajma Chawal",
+                "calories": 550
+            },
+            "dinner": {
+                "name": "Soup & Salad",
+                "calories": 200
+            }
+        },
+        "2025-12-31": {
+            "breakfast": {
+                "name": "Pancakes",
+                "calories": 450
+            },
+            "lunch": {
+                "name": "Veg Burger",
+                "calories": 600
+            },
+            "dinner": {
+                "name": "Party Platter",
+                "calories": 800
+            }
+        },
+        "2026-01-01": {
+            "breakfast": {
+                "name": "Fruit Bowl",
+                "calories": 150
+            },
+            "lunch": {
+                "name": "Dal Tadka",
+                "calories": 400
+            },
+            "dinner": {
+                "name": "Mixed Veg",
+                "calories": 300
+            }
+        },
+        "2026-01-10": {
+            "breakfast": {
+                "name": "Upma",
+                "calories": 300
+            },
+            "lunch": {
+                "name": "Chicken Curry",
+                "calories": 500
+            },
+            "dinner": {
+                "name": "Roti Sabzi",
+                "calories": 350
+            }
+        },
+        "2026-01-20": {
+            "breakfast": {
+                "name": "Stuffed Paratha",
+                "calories": 450
+            },
+            "lunch": {
+                "name": "Pasta",
+                "calories": 550
+            },
+            "dinner": {
+                "name": "Stir Fry Tofu",
+                "calories": 300
+            }
+        },
+        "2026-01-28": {
+            "breakfast": {
+                "name": "Paneer",
+                "calories": 320
+            },
+            "lunch": {
+                "name": "Chicken",
+                "calories": 520
+            },
+            "dinner": {
+                "name": "Soya chunks",
+                "calories": 350
+            }
+        },
+        "2026-01-29": {
+            "breakfast": {
+                "name": "Omelete",
+                "calories": 380
+            },
+            "lunch": {
+                "name": "Rice",
+                "calories": 450
+            },
+            "dinner": {
+                "name": "Fish Curry",
+                "calories": 380
+            }
+        },
+        "2026-02-01": {
+            "breakfast": {
+                "name": "Idli Sambar",
+                "calories": 280
+            },
+            "lunch": {
+                "name": "Paneer Tikka",
+                "calories": 450
+            },
+            "dinner": {
+                "name": "Khichdi",
+                "calories": 300
+            }
+        },
+        "2026-02-14": {
+            "breakfast": {
+                "name": "Special Waffles",
+                "calories": 500
+            },
+            "lunch": {
+                "name": "Italian Feast",
+                "calories": 700
+            },
+            "dinner": {
+                "name": "Candlelight Dinner",
+                "calories": 600
+            }
+        }
+    }
+}
