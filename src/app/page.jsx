@@ -270,7 +270,7 @@ export default function Home() {
               <span className="font-semibold">Meal Planner</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © 2025 Meal Planner. Made with ❤️ for better meal planning.
+              © 202 Meal Planner. Made with ❤️ for better meal planning.
             </p>
           </div>
         </div>
